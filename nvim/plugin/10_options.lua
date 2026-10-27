@@ -99,7 +99,6 @@ Config.new_autocmd('FileType', { 'checkhealth', 'help', 'qf' }, quick_close, 'Qu
 
 -- Diagnostics ================================================================
 --
---
 -- See also
 -- - `:h vim.diagnostic`
 -- - `:h vim.diagnostic.config()`
@@ -107,19 +106,19 @@ Config.new_autocmd('FileType', { 'checkhealth', 'help', 'qf' }, quick_close, 'Qu
 local diagnostic_opts = {
   -- Show signs on top of any other sign, but only for warnings and errors
   signs = {
-      priority = 9999,
-      severity = {
-          min = 'WARN',
-          max = 'ERROR',
-      },
+    priority = 9999,
+    severity = {
+      min = 'WARN',
+      max = 'ERROR',
+    },
   },
 
   -- Show all diagnostics as underline (for their messages type `<Leader>ld`)
   underline = {
-      severity = {
-          min = 'HINT',
-          max = 'ERROR',
-      },
+    severity = {
+      min = 'HINT',
+      max = 'ERROR',
+    },
   },
 
   -- Show more details immediately for errors on the current line
@@ -127,8 +126,8 @@ local diagnostic_opts = {
   virtual_text = {
     current_line = true,
     severity = {
-        min = 'ERROR',
-        max = 'ERROR',
+      min = 'ERROR',
+      max = 'ERROR',
     },
   },
 
