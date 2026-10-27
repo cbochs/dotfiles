@@ -78,6 +78,7 @@ now_if_args(function()
     -- - Visit 'SUPPORTED_LANGUAGES.md' file at
     --   https://github.com/nvim-treesitter/nvim-treesitter/blob/main
 
+    'bash',
     'c',
     'dang',
     'dockerfile',
@@ -89,15 +90,22 @@ now_if_args(function()
     'gotmpl',
     'gowork',
     'graphql',
+    'hcl',
     'html',
+    'javascript',
     'json',
     'json5',
     'jsonnet',
     'markdown_inline',
     'nix',
+    'python',
     'ruby',
     'rust',
+    'sql',
+    'terraform',
     'toml',
+    'tsx',
+    'typescript',
     'yaml',
   }
 
